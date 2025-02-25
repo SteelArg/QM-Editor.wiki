@@ -20,13 +20,13 @@ If you want a world with a different size then click the **New** button. In the 
 
 ## Assets
 
-Custom Assets are possible and are explained **Here**.
+Custom Assets are possible and are explained [**Here**](https://github.com/SteelArg/QM-Editor/wiki/Custom-Assets).
 
 Assets are split into four categories: Tiles, Characters, Accessories, Props. Each of them have their specialities.
 * **Tile**
 There can be no more than one tile per grid cell. When placed the previous tile is automatically removed. Can vary in height allowing walls and stairs. Affects other grid objects lift (Y Position).
 * **Character**
-There can be multiple characters on one grid cell. They have a base sprite which supports **Variations**.
+There can be multiple characters on one grid cell. They have a base sprite which supports [**Variations**](https://github.com/SteelArg/QM-Editor/wiki/Custom-Assets#asset-variations).
 * **Acessory**
 Accessories are not a standalone grid object. They are attached to the character so you can think of them as items. If they have the characters **Asset Variation** then they will show that as well.
 * **Prop**
