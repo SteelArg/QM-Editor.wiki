@@ -3,6 +3,6 @@
 ***
 
 **Contents:**
-* (User Manual)[https://github.com/SteelArg/QM-Editor/wiki/User-Manual]
+* [User Manual](https://github.com/SteelArg/QM-Editor/wiki/User-Manual)
 * Custom Assets
 * Custom Shaders
