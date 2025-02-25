@@ -4,5 +4,5 @@
 
 **Contents:**
 * [User Manual](https://github.com/SteelArg/QM-Editor/wiki/User-Manual)
-* Custom Assets
+* [Custom Assets](https://github.com/SteelArg/QM-Editor/wiki/Custom-Assets)
 * Custom Shaders
