@@ -12,7 +12,7 @@ Other assets sizes are free. They will be placed at the center of the grid cell.
 
 There are no restrictions but my recommendations are:
 * Lower case letters
-* Use underscore (_) to define categories
+* Use underscore ( _ ) to define categories
 
 For example: Tiles `desert_hill_sand.png` `water_shallow.gif`
 
@@ -22,7 +22,7 @@ Character and Accessories support variations.
 
 If you take a look at the steven Character asset it has 4 different files.
 
-Variations are defined after the double underscore (__) in the file name. For example: `steven.gif` `steven__side.gif` `steven__scared.gif`.
+Variations are defined after the double underscore ( __ ) in the file name. For example: `steven.gif` `steven__side.gif` `steven__scared.gif`.
 
 All asset variations are displayed as a single asset in the editor. For example: steven. But in the Character Editor or in the Inspector they can be selected. All of the accessories will try to replicate the character variation.
 
